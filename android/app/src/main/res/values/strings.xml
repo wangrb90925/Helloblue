@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Helloblue</string>
+    <string name="forgot_password"><u>Forgot Password</u></string>
+    <string name="signup"><u>Sign Up</u></string>
+    <string name="login"><u>Log In</u></string>
+    <string name="resend"><u>Resend</u></string>
+    <string name="upload_your_logo"><u>Upload your company logo</u></string>
+    <string name="srn_drawer_open">Open</string>
+    <string name="srn_drawer_close">Close</string>
+    <string name="srn_ex_no_menu_view">No view for menu provided. You must either call .withMenuView(View) or pass a valid resource id to .withMenuLayout(int)</string>
+    <string name="srn_ex_bad_content_view">Your content view must contain exactly one child. Make sure you call inject() after setContentView().</string>
+</resources>
